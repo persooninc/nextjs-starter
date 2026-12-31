@@ -1,0 +1,3 @@
+# Made-up value planted for a demo recording on 2026-12-14 and removed in the next commit (818bc18).
+# It unlocks nothing. Listed by commit, file and line, so the scan still reports anything else.
+63953b9150fa22cb09e5cac1f7b7fc25914d4ddb:lib/demo-credential.ts:generic-api-key:2
